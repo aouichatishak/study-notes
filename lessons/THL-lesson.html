@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THL Lessons - SCS Student Hub</title>
+    <style>
+        /* Using the same consistent styles */
+        body {
+            font-family: sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        header h1 {
+            color: #333;
+        }
+        a {
+            text-decoration: none;
+        }
+        .lesson-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .lesson-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+        .lesson-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+        .lesson-card h3 {
+            margin: 0;
+            color: #7c0909; /* A new color for lesson cards */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>THL: Lessons</h1>
+        <p>Select a topic to view the visual notes and explanations.</p>
+    </header>
+
+    <div class="lesson-grid">
+        <!-- Each card will link to a specific lesson page -->
+        <a href="#">
+            <div class="lesson-card">
+                <h3>Regular Expressions</h3>
+            </div>
+        </a>
+        <a href="finite-automata.html">
+            <div class="lesson-card">
+                <h3>Finite Automata (Deterministic & Non-Deterministic)</h3>
+            </div>
+        </a>
+        <a href="#">
+            <div class="lesson-card">
+                <h3>Context-Free Grammars</h3>
+            </div>
+        </a>
+        <a href="#">
+            <div class="lesson-card">
+                <h3>Parsing & Lexing</h3>
+            </div>
+        </a>
+    </div>
+
+</body>
+</html>

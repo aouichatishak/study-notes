@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operating System - SCS Student Hub</title>
+    <style>
+        /* Reusing the same styling for consistency */
+        body {
+            font-family: sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        header h1 {
+            color: #333;
+        }
+        a {
+            text-decoration: none; /* Removes the underline from links */
+        }
+        .section-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+        .section-card h3 {
+            margin: 0;
+            color: #d9534f; /* A slightly different color for section cards */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Operating System</h1>
+        <p>Choose a section to find materials for the OS module.</p>
+    </header>
+
+    <div class="section-grid">
+        <!-- Card for Lessons -->
+        <a href="#">
+            <div class="section-card">
+                <h3>Lessons</h3>
+            </div>
+        </a>
+
+        <!-- Card for TDs -->
+        <a href="#">
+            <div class="section-card">
+                <h3>TDs (Travaux Dirigés)</h3>
+            </div>
+        </a>
+
+        <!-- Card for TPs -->
+        <a href="#">
+            <div class="section-card">
+                <h3>TPs (Travaux Pratiques)</h3>
+            </div>
+        </a>
+
+        <!-- Card for Exams -->
+        <a href="#">
+            <div class="section-card">
+                <h3>Exams</h3>
+            </div>
+        </a>
+    </div>
+
+</body>
+</html>
